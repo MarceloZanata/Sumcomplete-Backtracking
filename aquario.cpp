@@ -19,6 +19,7 @@ int main() {
         }
     }
 
+    // começa no maior valor possível e vai atualizando conforme
     ll resposta = LLONG_MAX;
 
     // fixa linha de cima e vai expandindo a de baixo
